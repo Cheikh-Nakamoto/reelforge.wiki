@@ -124,7 +124,8 @@ de rebond, de zoom ni de glissement : la sobriété fait le style.
 ![Avant / après : un rush téléphone, sous-titré avec sous-titres-the-take](images/sous-titres-the-take-avant-apres.gif)
 
 *Démo du 2026-12-09 : les 14 premières secondes d'un rush téléphone portrait (la dernière phrase, en anglais, est
-gardée telle quelle), chaîne par défaut du skill, une punchline en orange. [Vidéo avec le son](https://github.com/Cheikh-Nakamoto/Moun-Skill/blob/main/plugins/02-design-creative/skills/sous-titres-the-take/example/demo/demo-the-take.mp4).*
+gardée telle quelle), chaîne par défaut du skill, une punchline en orange. [Vidéo avec le son](https://github.com/Cheikh-Nakamoto/Moun-Skill/blob/main/plugins/02-design-creative/skills/sous-titres-the-take/example/demo/demo-the-take.mp4)
+(réservée à l'équipe : Moun-Skill est un dépôt privé).*
 
 Temps chronométrés sur cette démo (horloge murale, machine de mesure i5-7200U, pendant qu'un autre montage occupait aussi le
 processeur, donc des majorants) :
@@ -138,7 +139,7 @@ processeur, donc des majorants) :
 
 ### Où il vit
 
-Le skill est versionné dans le dépôt de skills **Moun-Skill**
+Le skill est versionné dans le dépôt de skills **Moun-Skill**, privé et réservé à l'équipe
 ([`plugins/02-design-creative/skills/sous-titres-the-take`](https://github.com/Cheikh-Nakamoto/Moun-Skill/tree/main/plugins/02-design-creative/skills/sous-titres-the-take))
 et s'installe pour Claude Code dans `~/.claude/skills/sous-titres-the-take/` :
 
